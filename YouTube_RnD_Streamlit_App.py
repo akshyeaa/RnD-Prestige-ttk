@@ -42,7 +42,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown("<div class='main-title'>🔧 Product R&D Intelligence System</div>", unsafe_allow_html=True)
-st.markdown("<div class='subtitle'>AI system to convert YouTube customer feedback into actionable R&D insights</div>", unsafe_allow_html=True)
+st.markdown("<div class='subtitle'System to convert YouTube customer feedback into actionable R&D insights</div>", unsafe_allow_html=True)
 
 # ================= INPUT =================
 with st.container():
@@ -265,3 +265,4 @@ Generate a professional engineering document.
     # ================= FOOTER =================
     st.markdown("---")
     st.caption("Built for R&D & Innovation teams | YouTube + Groq + LangChain | Export-ready reports")
+
